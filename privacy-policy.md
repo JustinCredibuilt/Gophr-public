@@ -1,10 +1,10 @@
 # Gophr Privacy Policy
 
-Last updated: November 5, 2026
+Last updated: December 8, 2026
 
 This policy explains how Gophr for iPhone and Apple Watch handles your information and describes its companion website. “We” and “us” mean the developer of Gophr.
 
-Gophr records walks, runs, cycles, and drives and creates a personal activity history and heatmap. Your activity history is stored on your devices. You do not need a Gophr account, and we do not operate a server that receives your activity history. Optional Apple services, backups, exports, and support communications are described below.
+Gophr records activities such as walks, runs, rides, and drives and creates a personal activity history and heatmap. Your activity history is stored on your devices by default. You do not need a Gophr account, and we do not operate a server that receives your activity history. Optional Apple services, backups, exports, and support communications are described below.
 
 ## Information Gophr accesses and how it is used
 
@@ -18,11 +18,19 @@ You can also enter activity names, notes, dates, and manually drawn or edited ro
 
 ### Location permission choices
 
-Onboarding and browsing do not require location permission. Gophr explains and requests location access when you choose GPS recording or current location. Recording may request precise and background access to preserve your route while the screen is locked. Denying location leaves manual entries, history, backups, and exports available. Gophr does not request Motion & Fitness permission or collect Core Motion activity readings.
+Onboarding and browsing do not require location permission. Gophr explains and requests location access when you choose GPS recording or current location. Recording may request precise and background access to preserve your route while the screen is locked. Denying location does not prevent you from browsing your history, creating manual entries, or using backups and exports. The free activity allowance and subscription rules still apply.
+
+### Automatic recording and Motion & Fitness
+
+Automatic recording is off by default. If you turn it on in Gophr’s Settings, the feature requests Always Allow location access and uses Motion & Fitness permission on your iPhone. It uses Apple’s Core Motion activity classifications, such as walking, running, cycling, or driving, along with background location changes and brief GPS checks to detect sustained movement. This can happen while Gophr is not open. Detection takes place on your iPhone. If tracking starts, Gophr saves the detected activity type and GPS route in your local history like any other recording. It does not send motion readings or routes to a Gophr server.
 
 ### Apple Health
 
-If you enable **Export workouts to Apple Health** and grant the relevant permissions, Gophr uses HealthKit on your paired Apple Watch for eligible walks, runs, and cycles. This includes Watch-started workouts and iPhone-started workouts mirrored to the Watch. Drive activities are not exported as fitness workouts. It requests access to read heart rate, active energy burned, walking/running distance, and cycling distance, and permission to save workouts, workout routes, active energy, and distance. Available measurements are used to support the active workout and its record in Apple Health and Fitness.
+**Importing into Gophr:** When you choose **Import workouts from Apple Health** in Gophr’s Settings or turn on **Automatically sync workouts**, Gophr requests read access to workouts and workout routes on your iPhone. It imports eligible walks, runs, and bike rides with GPS routes and uses them to show your history, activity statistics, and heatmap. Imported records can include the workout identifier and type, start and end times, duration, distance, source app name and identifier, and route points with coordinates, timestamps, elevation, and accuracy where available. This import does not request access to heart rate or other Health measurements. If you enable automatic sync, Gophr also checks for eligible routes while the app is open.
+
+Gophr saves imported workouts in its local activity history. **Current versions can include these imported workouts and routes in backups and exported activity files.** If you choose iCloud Drive or another cloud provider as a destination, those files may be stored by that provider. If you want to keep imported Health records out of cloud files, leave automatic backups off for cloud destinations and don’t save or share Gophr exports to cloud storage. Apple’s device backup settings are separate.
+
+**Exporting to Apple Health:** If you enable **Export workouts to Apple Health** and grant the relevant permissions, Gophr uses HealthKit on your paired Apple Watch for eligible walks, runs, and cycles. This includes Watch-started workouts and iPhone-started workouts mirrored to the Watch. Drive activities are not exported as fitness workouts. It requests access to read heart rate, active energy burned, walking/running distance, and cycling distance, and permission to save workouts, workout routes, active energy, and distance. Available measurements are used to support the active workout and its record in Apple Health and Fitness.
 
 Health access is optional. Gophr does not use HealthKit information for advertising, marketing, data brokerage, or unrelated profiling, and does not send it to a Gophr server. Apple controls storage and any synchronization of your Health records under your Apple settings.
 
@@ -34,7 +42,7 @@ Gophr can generate local diagnostic logs containing technical events, activity i
 
 ### Purchases and free activity allowance
 
-Gophr uses Apple's StoreKit to offer the yearly **Gophr_sub** subscription. Apple processes payment and provides signed purchase and entitlement information, including the product identifier, transaction status, renewal status, and revocation status. Gophr verifies this information on your device to unlock activity recording, manual entry creation and editing, and backup imports after the free 20 km allowance. We do not receive your payment card details or send your activity history to Apple for purchase verification. Apple retains purchase records under its own policies; deleting Gophr does not delete your App Store purchase history.
+Gophr uses Apple's StoreKit to offer the yearly **Gophr_sub** subscription. Apple processes payment and provides signed purchase and entitlement information, including the product identifier, transaction status, renewal status, and revocation status. Gophr verifies this information on your device to unlock activity recording, manual entry creation and editing, and imports after the free 20 km allowance. Distance from Apple Health workouts imported into Gophr can count toward that allowance. We do not receive your payment card details or send your activity history to Apple for purchase verification. Apple retains purchase records under its own policies; deleting Gophr does not delete your App Store purchase history.
 
 Gophr stores activity identifiers and the highest distance counted for each activity locally to measure cumulative use of the free allowance. Shortening or deleting activities, clearing local activity data, or importing an older backup does not reset that allowance. The paired iPhone and Apple Watch exchange these usage records and purchase access status to apply the limit on both devices. These records are not sent to a developer-operated server. Usage records remain until the app is deleted from the relevant device; device backups and paired-device synchronization may restore them. History viewing and data exports remain available without purchasing. Gophr does not offer ad-supported access or include an advertising SDK.
 
@@ -65,7 +73,7 @@ Opening a policy, attribution, or support link launches the relevant website, su
 - **Your paired devices:** Gophr uses Apple's device connectivity services to exchange recording controls, settings, activity status, and recorded routes between your iPhone and Apple Watch. Watch recordings are retained locally while awaiting transfer to your iPhone.
 - **Apple Maps:** Gophr uses Apple's MapKit to display maps. Loading maps can send requests to Apple, including the map area requested and network information such as your IP address. Apple's handling of map-service information is explained in [Apple Maps & Privacy](https://www.apple.com/legal/privacy/data/en/apple-maps/).
 - **Apple Health:** When you enable Health export and authorize access, workout information and routes are saved to Apple Health. Other apps can access those records only as permitted by your Health sharing settings.
-- **Backups and exports you choose:** Gophr writes activity data to the folder or export destination you select. If that destination uses iCloud Drive or another storage provider, that provider may upload and store the files. Automatic backups write to your chosen folder when enabled. Backup and export files can contain precise routes, activity details, notes, and retained records of deleted activities. Importing a backup reads from the location you select.
+- **Backups and exports you choose:** Gophr writes activity data to the folder or export destination you select. If that destination uses iCloud Drive or another storage provider, that provider may upload and store the files. Automatic backups write to your chosen folder when enabled. Backup and export files can contain precise routes, activity details, notes, imported Apple Health workouts and routes, and retained records of deleted activities. Importing a backup reads from the location you select.
 - **Device backups:** Depending on your device settings, Apple's device backup or transfer features may copy app data independently of Gophr's optional backup feature.
 - **Support and diagnostics:** Information you submit to support, and diagnostics made available through Apple, may be received by us as described above.
 
@@ -85,7 +93,7 @@ When you independently choose a storage provider or share an exported file with 
 
 **Backups and exports:** These remain in the locations you chose until you delete them. Turning off automatic backups or clearing local data does not remove existing files. Delete those files through Files or your storage provider, including any recently deleted items or retained versions. Manage device backups separately in Apple's backup settings. Temporary files used to prepare imports or exports can remain in the app's temporary storage until cleaned up by the app or operating system, or until the app is deleted.
 
-**Apple Health:** Deleting an activity in Gophr, clearing Gophr's local data, disabling export, or uninstalling Gophr does not delete previously saved Health records. Use the Health app's data management controls to delete Gophr's workouts, routes, and associated measurements.
+**Apple Health:** Gophr’s imported copies are separate from the originals in Apple Health. Turning off automatic sync, revoking permission, or deleting the original in Apple Health does not erase an existing Gophr copy. Deleting an imported activity from Gophr history can leave records in local storage as described above. To remove the local copies, turn off automatic sync and use **Settings → Clear local data → Delete local data**. This clears other Gophr activity history too. Remove any backup or export copies separately. These actions do not delete the originals or workouts Gophr previously saved to Apple Health. To remove data from Apple Health itself, use the Health app’s data management controls.
 
 **App removal:** Deleting the app removes its local app data on that device; offloading an app can retain its data. Copies on other devices or in Health, exports, or backups must be removed separately.
 
@@ -94,6 +102,8 @@ When you independently choose a storage provider or share an exported file with 
 ## Your choices and withdrawing permission
 
 - Change or revoke Gophr's location permission, including precise location and background access, in your device's **Settings → Privacy & Security → Location Services**. This may limit location display and route recording.
+- Turn off **Enable automatic recording** in Gophr’s Settings to stop automatic detection. To revoke access, change Gophr’s location permission and turn off its access under **Settings → Privacy & Security → Motion & Fitness** on your iPhone.
+- Turn off **Automatically sync workouts** under **Apple Health imports** in Gophr’s Settings to stop automatic reads. To also prevent future manual imports, revoke Gophr’s workout and route read permissions in Apple Health.
 - Turn off **Export workouts to Apple Health** in Gophr's Settings and manage Gophr's read and write permissions in Apple Health. Stop an active workout before changing export settings if you want it to stop using Health.
 - Turn off **Automatic** in Gophr's **Settings → Backup** to stop future automatic backups.
 - Use **Settings → Backup → Export data** to obtain a copy of your activity data, and the deletion controls described above to remove it.
