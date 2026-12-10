@@ -1,6 +1,6 @@
 # Gophr public website
 
-A static landing page for Gophr, with no build step, analytics, JavaScript, or hosted fonts. The App Store support and privacy URLs point to the existing Markdown documents on GitHub; leave those paths intact.
+A static landing page for Gophr, with no build step, analytics, or hosted fonts. A small local script adds buttons and keyboard controls to the swipeable screenshot gallery. The App Store support and privacy URLs point to the existing Markdown documents on GitHub; leave those paths intact.
 
 ## Preview locally
 

@@ -10,6 +10,7 @@
   <meta property="og:description" content="A private activity tracker for iPhone and Apple Watch. Every outing adds to your personal map.">
   <link rel="icon" href="assets/gophr-icon.png" type="image/png">
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/carousel.js" defer></script>
   <title>Gophr | See where you’ve been</title>
 </head>
 <body>
@@ -17,7 +18,7 @@
   <header class="shell mast">
     <a class="brand" href="./"><img src="assets/gophr-icon.png" width="40" height="40" alt=""><span>Gophr</span></a>
     <nav aria-label="Main">
-      <a href="#features">Features</a>
+      <a href="#screenshots">App preview</a>
       <a href="https://github.com/JustinCredibuilt/Gophr-public/blob/main/support.md">Support</a>
     </nav>
   </header>
@@ -34,6 +35,48 @@
         <img src="assets/route-map.svg" alt="Illustration of overlapping recorded routes in orange, yellow and green on a neighborhood map." width="640" height="544" fetchpriority="high">
         <figcaption>Illustrative routes</figcaption>
       </figure>
+    </section>
+    <section class="shell showcase" id="screenshots" aria-labelledby="screenshots-title">
+      <p class="eyebrow">Inside Gophr</p>
+      <h2 id="screenshots-title">From first step to full map.</h2>
+      <p class="showcase-intro">Take a look around the iPhone app.</p>
+      <ul class="screen-track" id="screen-track" tabindex="0" aria-label="Gophr iPhone screenshots" role="list">
+        <li class="screen-card">
+          <figure>
+            <img src="assets/screens/01-heatmap.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Gophr heatmap over Edmonton, with recorded routes drawn in green and yellow.">
+            <figcaption><strong>Personal heatmap</strong><span>See familiar routes light up as your map grows.</span></figcaption>
+          </figure>
+        </li>
+        <li class="screen-card">
+          <figure>
+            <img src="assets/screens/03-record.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Recording screen with five activity types and the Start recording button.">
+            <figcaption><strong>Record an outing</strong><span>Pick a walk, run, cycle, ride or drive.</span></figcaption>
+          </figure>
+        </li>
+        <li class="screen-card">
+          <figure>
+            <img src="assets/screens/05-elevation.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A saved walk shown as a colour-coded elevation trace.">
+            <figcaption><strong>Route details</strong><span>Revisit the distance, elevation gain and shape of an outing.</span></figcaption>
+          </figure>
+        </li>
+        <li class="screen-card">
+          <figure>
+            <img src="assets/screens/06-history.webp" width="660" height="1434" loading="lazy" decoding="async" alt="History screen showing saved activities with small route maps and filters.">
+            <figcaption><strong>Activity history</strong><span>Find and revisit past outings in one place.</span></figcaption>
+          </figure>
+        </li>
+        <li class="screen-card">
+          <figure>
+            <img src="assets/screens/07-stats.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Statistics screen showing total distance and an activity chart.">
+            <figcaption><strong>Activity stats</strong><span>See how your distance adds up over time.</span></figcaption>
+          </figure>
+        </li>
+      </ul>
+      <div class="screen-controls" hidden>
+        <button type="button" data-slide="-1" aria-label="Previous screenshot" aria-controls="screen-track"><span aria-hidden="true">←</span></button>
+        <span class="screen-position" aria-live="polite" aria-atomic="true"></span>
+        <button type="button" data-slide="1" aria-label="Next screenshot" aria-controls="screen-track"><span aria-hidden="true">→</span></button>
+      </div>
     </section>
     <section class="shell features" id="features" aria-labelledby="features-title">
       <p class="eyebrow">What you can do</p>

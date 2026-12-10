@@ -39,3 +39,20 @@ h3{font-size:1.13rem;line-height:1.25;margin-bottom:.45rem}
 .footer{border-top:1px solid var(--line);min-height:84px;color:var(--muted);font-size:.9rem}
 @media(max-width:760px){.shell{width:calc(100% - 40px)}.hero,.pricing{grid-template-columns:1fr}.hero{gap:2rem}.tiles{grid-template-columns:1fr}.tiles article{min-height:0}.mast{min-height:70px}}
 @media(max-width:360px){.shell{width:calc(100% - 32px)}.footer{flex-wrap:wrap;justify-content:flex-start;padding-block:1rem} h1{font-size:3rem}}
+
+.showcase{padding-block:2.7rem 3rem;border-top:1px solid var(--line)}
+.showcase-intro{margin-top:.6rem;color:var(--muted)}
+.screen-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 2 * 1rem) / 3);gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;margin:1.5rem 0 0;padding:0 0 .7rem;scrollbar-color:var(--fern) transparent}
+.screen-track:focus-visible,.screen-controls button:focus-visible{outline:3px solid #995103;outline-offset:4px;border-radius:5px}
+.screen-card{min-width:0;scroll-snap-align:start}
+.screen-card figure{display:flex;flex-direction:column;align-items:center;gap:.9rem;height:100%;margin:0;padding:clamp(.65rem,2vw,1.1rem);background:var(--white);border:1px solid var(--line);border-radius:1.15rem}
+.screen-card img{display:block;width:min(100%,225px);height:auto;border-radius:.8rem;background:#0d342b}
+.screen-card figcaption{display:grid;gap:.2rem;text-align:center;line-height:1.35}
+.screen-card figcaption strong{font-size:1.05rem}
+.screen-card figcaption span{font-size:.9rem;color:var(--muted)}
+.screen-controls:not([hidden]){display:flex;align-items:center;justify-content:center;gap:.9rem;margin-top:.65rem}
+.screen-controls button{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--fern);color:var(--fern);background:var(--white);font:750 1.3rem/1 system-ui;cursor:pointer}
+.screen-controls button:hover:not([aria-disabled="true"]){background:var(--fern);color:var(--white)}
+.screen-controls button[aria-disabled="true"]{opacity:.48;cursor:default}
+.screen-position{min-width:11ch;text-align:center;color:var(--muted);font-size:.85rem;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.screen-track{grid-auto-columns:min(80%,270px);gap:.75rem}}
