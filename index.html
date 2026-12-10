@@ -40,10 +40,37 @@
       <p class="eyebrow">Inside Gophr</p>
       <h2 id="screenshots-title">From first step to full map.</h2>
       <p class="showcase-intro">Explore the iPhone app and see an example heatmap.</p>
-      <ul class="screen-track" id="screen-track" tabindex="0" aria-label="Gophr screenshots and heatmap illustration" role="list">
+      <ul class="screen-track" id="screen-track" tabindex="0" aria-label="Gophr screenshots" role="list">
         <li class="screen-card">
           <figure>
-            <img src="assets/screens/personal-heatmap.webp" width="660" height="1435" loading="lazy" decoding="async" alt="Gophr personal heatmap showing recorded routes across Edmonton.">
+            <svg viewBox="0 0 322 700" width="322" height="700" role="img" aria-labelledby="heatmap-slide-title heatmap-slide-description" style="display:block;width:min(100%,225px);height:auto;border-radius:.8rem">
+              <title id="heatmap-slide-title">Make the world your map.</title>
+              <desc id="heatmap-slide-description">Build a personal heatmap of everywhere you go. A real Gophr screenshot shows recorded routes across Edmonton in an inset phone frame.</desc>
+              <defs>
+                <clipPath id="heatmap-brand-icon">
+                  <rect x="23" y="19" width="30" height="30" rx="7"/>
+                </clipPath>
+                <clipPath id="heatmap-phone-screen">
+                  <rect x="44" y="166" width="234" height="499" rx="20"/>
+                </clipPath>
+                <filter id="heatmap-phone-shadow" x="-12%" y="-6%" width="128%" height="115%">
+                  <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#020c09" flood-opacity=".75"/>
+                </filter>
+              </defs>
+              <rect width="322" height="700" fill="#0b3028"/>
+              <path d="M195 0h127v100c-63-3-111-40-127-100z" fill="#185745"/>
+              <path d="M0 476c114-14 229-9 322 73v151H0z" fill="#195d49"/>
+              <path d="M112 700c44-74 119-114 210-117v117z" fill="#f7c342"/>
+              <g font-family="system-ui, -apple-system, sans-serif" fill="#f7f1df">
+                <image href="assets/gophr-icon.png" x="23" y="19" width="30" height="30" clip-path="url(#heatmap-brand-icon)"/>
+                <text x="60" y="45" font-size="23" font-weight="750" letter-spacing="-.55">Gophr</text>
+                <text x="23" y="89" font-size="29" font-weight="800" letter-spacing="-.9">Make the world</text>
+                <text x="23" y="120" font-size="29" font-weight="800" letter-spacing="-.9" fill="#8edeb7">your map.</text>
+                <text x="23" y="141" font-size="10" font-weight="500">Build a personal heatmap of everywhere you go.</text>
+              </g>
+              <rect x="39.5" y="161.5" width="243" height="508" rx="25" fill="#0b1210" stroke="#a5b3a9" stroke-width="1.5" filter="url(#heatmap-phone-shadow)"/>
+              <image href="assets/screens/personal-heatmap.webp" x="44" y="166" width="234" height="499" clip-path="url(#heatmap-phone-screen)" preserveAspectRatio="xMidYMid meet"/>
+            </svg>
             <figcaption><strong>Personal heatmap</strong><span>See familiar routes light up as your map grows.</span></figcaption>
           </figure>
         </li>
