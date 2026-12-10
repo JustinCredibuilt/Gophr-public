@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="1434" viewBox="0 0 660 1434">
+  <defs>
+    <pattern id="blocks" width="49" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(-11)">
+      <path d="M0 0h49v56" fill="none" stroke="#536d66" stroke-width="3"/>
+      <path d="M0 28h49M23 0v56" fill="none" stroke="#3b554e" stroke-width="1.4"/>
+    </pattern>
+    <clipPath id="screen"><rect x="77" y="347" width="506" height="976" rx="52"/></clipPath>
+  </defs>
+  <rect width="660" height="1434" rx="30" fill="#0c3027"/>
+  <circle cx="654" cy="15" r="220" fill="#175541"/>
+  <path d="M0 1090C137 1020 312 1060 471 1191L660 1291v143H0Z" fill="#17664f"/>
+  <path d="M393 1434c59-113 146-208 267-245v245Z" fill="#f6c449"/>
+  <g font-family="system-ui, sans-serif" font-weight="700">
+    <text x="47" y="90" font-size="43" fill="#f7f3df">Gophr</text>
+    <text x="47" y="172" font-size="56" fill="#f7f3df">Make the world</text>
+    <text x="47" y="232" font-size="56" fill="#94ddb4">your map.</text>
+    <text x="47" y="283" font-size="23" fill="#c1d7cc">Illustrated routes • fictional map</text>
+  </g>
+  <rect x="68" y="338" width="524" height="994" rx="61" fill="#142722" stroke="#77978c" stroke-width="5"/>
+  <g clip-path="url(#screen)">
+    <rect x="77" y="347" width="506" height="976" fill="#233a34"/>
+    <path d="M80 421l143 31 33 137-49 71-130-2M422 409l161-21v233l-61-7-60-118M117 980l51-81 99 20 26 69-47 104-153-14M403 1078l64-59 116 57v184l-161 20z" fill="#285141"/>
+    <rect x="77" y="347" width="506" height="976" fill="url(#blocks)"/>
+    <path d="M59 790c124-136 119 39 276 31s140-122 266-131" fill="none" stroke="#102620" stroke-width="57"/>
+    <path d="M59 790c124-136 119 39 276 31s140-122 266-131" fill="none" stroke="#416b65" stroke-width="42"/>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M99 493l89 24 63 101 58-37 76-14 90 44 68-49M208 375l30 83-3 100 48 98 28 130-43 87 8 132-13 159M450 364l-8 161-50 79 33 102 36 165-25 136-65 161M103 1140l144-38 147 24 162-84" stroke="#8ca398" stroke-width="3.5" opacity=".6"/>
+      <path d="M128 569l119 49 61-36 77-14 47 29-34 75-64-6-37 63 14 57-43 87 8 132 101 24 57-28 26-112-35-40-32-118 5-59" stroke="#66d28c" stroke-width="18" opacity=".15"/>
+      <path d="M128 569l119 49 61-36 77-14 47 29-34 75-64-6-37 63 14 57-43 87 8 132 101 24 57-28 26-112-35-40-32-118 5-59M276 1005l-67 44-82-24-20-59M247 618l-25 71-54 36-54-36M385 568l29-45 61-14 33-73M377 1029l22 91-63 67-94 9" stroke="#71df97" stroke-width="6"/>
+      <path d="M247 618l61-36 77-14 47 29-34 75-64-6-37 63 14 57-43 87 8 132 101 24 57-28" stroke="#f9ac54" stroke-width="7" opacity=".95"/>
+      <path d="M432 597l-34 75-64-6-37 63 14 57" stroke="#ef854e" stroke-width="9"/>
+    </g>
+    <rect x="99" y="1212" width="462" height="77" rx="38" fill="#132c23"/>
+    <path d="M174 1244l16-11 16 11v21h-32zM276 1264v-29h30v29zm100-13h32m-16-16v31m76 0v-31h31v31z" fill="none" stroke="#d3eadb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
