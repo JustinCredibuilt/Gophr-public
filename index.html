@@ -4,24 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f5e9">
-  <meta name="description" content="Record walks, runs, rides and drives on iPhone and Apple Watch. Build a personal GPS heatmap of everywhere you go.">
+  <meta name="description" content="See where you’ve been and find new streets to explore. Gophr turns GPS routes into a private heatmap on iPhone and Apple Watch.">
   <link rel="canonical" href="https://gowithgophr.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gophr">
-  <meta property="og:title" content="Gophr | See where you’ve been">
-  <meta property="og:description" content="Record walks, runs, rides and drives on iPhone and Apple Watch. Build a personal GPS heatmap of everywhere you go.">
+  <meta property="og:title" content="Gophr | Your private GPS heatmap for exploring">
+  <meta property="og:description" content="See where you’ve been and find new streets to explore. Gophr turns GPS routes into a private heatmap on iPhone and Apple Watch.">
   <meta property="og:url" content="https://gowithgophr.com/">
   <meta property="og:image" content="https://gowithgophr.com/assets/featured-heatmap.webp">
   <meta property="og:image:alt" content="Gophr’s personal GPS heatmap">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Gophr | See where you’ve been">
-  <meta name="twitter:description" content="Record walks, runs, rides and drives on iPhone and Apple Watch. Build a personal GPS heatmap of everywhere you go.">
+  <meta name="twitter:title" content="Gophr | Your private GPS heatmap for exploring">
+  <meta name="twitter:description" content="See where you’ve been and find new streets to explore. Gophr turns GPS routes into a private heatmap on iPhone and Apple Watch.">
   <meta name="twitter:image" content="https://gowithgophr.com/assets/featured-heatmap.webp">
   <meta name="twitter:image:alt" content="Gophr’s personal GPS heatmap">
   <link rel="icon" href="assets/gophr-icon.png" type="image/png">
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/carousel.js" defer></script>
-  <title>Gophr | See where you’ve been</title>
+  <style>
+    .hero h1{font-size:clamp(2.9rem,6.2vw,5.2rem)}
+    .hero h1 em{display:block}
+    .hero-import{margin-top:1rem;color:var(--muted);font-size:.95rem}
+    .hero-import a{color:var(--fern);font-weight:750}
+    .import-guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(1rem,4vw,3rem);padding:clamp(1.35rem,4vw,2.5rem);background:var(--white);border:1px solid var(--line);border-radius:1.25rem}
+    .import-guide h2{font-size:clamp(1.9rem,4.1vw,2.9rem)}
+    .import-guide p:not(.eyebrow){color:var(--muted)}
+    .import-guide p+p{margin-top:.75rem}
+    .import-guide .import-note{font-size:.92rem}
+    @media(max-width:760px){.import-guide{grid-template-columns:1fr}}
+  </style>
+  <title>Gophr | Your private GPS heatmap for exploring</title>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -37,9 +49,10 @@
     <section class="shell hero" aria-labelledby="headline">
       <div>
         <p class="eyebrow">For iPhone &amp; Apple Watch</p>
-        <h1 id="headline">See where<br>you’ve <em>been.</em></h1>
-        <p class="intro">Record your walks, runs, rides and drives. Every outing adds to your personal heatmap, from the usual loop to a road you’ve never taken.</p>
+        <h1 id="headline">See where you’ve been. <em>Find what’s next.</em></h1>
+        <p class="intro">Your usual routes light up on a private heatmap, so you can spot the streets and trails you’ve missed. No Gophr account needed.</p>
         <a class="download" href="https://apps.apple.com/app/id6805318083">Download Gophr <span aria-hidden="true">↗</span></a>
+        <p class="hero-import">Already track your outings? <a href="#import">Bring in Apple Health workouts.</a></p>
       </div>
       <figure class="atlas" style="width:100%;max-width:445px;justify-self:center">
         <div class="map-title"><span class="map-dot"></span> PERSONAL HEATMAP</div>
@@ -47,10 +60,21 @@
         <figcaption>Recorded routes</figcaption>
       </figure>
     </section>
+    <section class="shell import-guide" id="import" aria-labelledby="import-title">
+      <div>
+        <p class="eyebrow">Works with Apple Health</p>
+        <h2 id="import-title">Don’t start with an empty map.</h2>
+      </div>
+      <div>
+        <p>Bring in past walks, runs and bike rides with GPS routes from Apple Health, including workouts recorded in other apps that saved their routes there.</p>
+        <p>In Gophr, go to <strong>Settings → Integrations → Apple Health → Import workouts from Apple Health</strong> and grant access when asked.</p>
+        <p class="import-note">Workouts without a GPS route aren’t imported, and imported distance can count toward the free allowance. Direct Strava ZIP import isn’t available in this version.</p>
+      </div>
+    </section>
     <section class="shell showcase" id="screenshots" aria-labelledby="screenshots-title">
       <p class="eyebrow">Inside Gophr</p>
       <h2 id="screenshots-title">From first step to full map.</h2>
-      <p class="showcase-intro">Explore the iPhone app and see an example heatmap.</p>
+      <p class="showcase-intro">See how an example heatmap reveals which streets you’ve taken and where you could go next.</p>
       <ul class="screen-track" id="screen-track" tabindex="0" aria-label="Gophr screenshots" role="list">
         <li class="screen-card">
           <figure>
@@ -120,8 +144,8 @@
       <p class="eyebrow">What you can do</p>
       <h2 id="features-title">Make a map of your own.</h2>
       <div class="tiles">
-        <article><span class="number" aria-hidden="true">01</span><h3>Record an outing</h3><p>Start on your iPhone or Apple Watch, then revisit the route, distance and pace in your activity history.</p></article>
-        <article><span class="number" aria-hidden="true">02</span><h3>Find the roads you missed</h3><p>See your usual loops light up on the heatmap and spot the streets and paths you haven’t explored yet.</p></article>
+        <article><span class="number" aria-hidden="true">01</span><h3>Find the roads you missed</h3><p>See your usual loops light up on the heatmap and spot the streets and paths you haven’t explored yet.</p></article>
+        <article><span class="number" aria-hidden="true">02</span><h3>Record an outing</h3><p>Start on your iPhone or Apple Watch, then revisit the route, distance and pace in your activity history.</p></article>
         <article><span class="number" aria-hidden="true">03</span><h3>Keep your routes private</h3><p>No Gophr account needed. Activity history stays on your devices by default. You choose where to save your backups and exports.</p></article>
       </div>
     </section>
